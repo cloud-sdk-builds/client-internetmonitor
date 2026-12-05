@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-internetmonitor`](https://www.npmjs.com/package/@aws-sdk/client-internetmonitor/v/3.1184.0).
+[`@aws-sdk/client-internetmonitor`](https://www.npmjs.com/package/@aws-sdk/client-internetmonitor/v/3.1185.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-internetmonitor - [https://cloud-sdk-builds.github.io/?sdk=client-internetmonitor](https://cloud-sdk-builds.github.io/?sdk=client-internetmonitor)
-- @aws-sdk/client-internetmonitor v3.1184.0 - [https://cloud-sdk-builds.github.io/?sdk=client-internetmonitor&version=3.1184.0](https://cloud-sdk-builds.github.io/?sdk=client-internetmonitor&version=3.1184.0)
+- @aws-sdk/client-internetmonitor v3.1185.0 - [https://cloud-sdk-builds.github.io/?sdk=client-internetmonitor&version=3.1185.0](https://cloud-sdk-builds.github.io/?sdk=client-internetmonitor&version=3.1185.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1184.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1185.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-OnFGqDzSMR/N4kWkRiV9VH2I5Do7gpXw/+/ybHN8dAdVZMNtq7fatK+x+pTBoO+e
+sha384-netDiBpPjXMB4o6o99Aqi02Cf11+xTb36B359rEo39BXCIReX9SOENa4Zo7GiElV
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-internetmonitor": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1184.0/index.min.mjs"
+            "@aws-sdk/client-internetmonitor": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1185.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1184.0/index.min.mjs": "sha384-OnFGqDzSMR/N4kWkRiV9VH2I5Do7gpXw/+/ybHN8dAdVZMNtq7fatK+x+pTBoO+e"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1185.0/index.min.mjs": "sha384-netDiBpPjXMB4o6o99Aqi02Cf11+xTb36B359rEo39BXCIReX9SOENa4Zo7GiElV"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-internetmonitor": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1184.0/index.min.mjs"
+                        "@aws-sdk/client-internetmonitor": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1185.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1184.0/index.min.mjs": "sha384-OnFGqDzSMR/N4kWkRiV9VH2I5Do7gpXw/+/ybHN8dAdVZMNtq7fatK+x+pTBoO+e"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-internetmonitor@3.1185.0/index.min.mjs": "sha384-netDiBpPjXMB4o6o99Aqi02Cf11+xTb36B359rEo39BXCIReX9SOENa4Zo7GiElV"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1184.0`)
+* Always pin to a specific version (`@3.1185.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-internetmonitor/blob/refs/tags/3.1184.0/LICENSE
+https://github.com/cloud-sdk-builds/client-internetmonitor/blob/refs/tags/3.1185.0/LICENSE
 ```
 
 ---
